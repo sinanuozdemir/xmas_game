@@ -1,5 +1,4 @@
-import './theme.css';
-import './styles.css';
+// Critical page styles load directly from index.html, before module startup.
 import { layoutCity, type CityLayout } from './city/CityLayout';
 import { CityLoadError, loadCity } from './city/loadCity';
 import { loadSleighModels } from './entities/SleighModels';

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "slug": "princeton",
+  "name": "Princeton",
+  "region": "New Jersey, USA",
+  "map": "map.json",
+  "spawn": { "lat": 40.35203, "lon": -74.65208, "heading": 240 },
+  "sky": { "aurora": false },
+  "landmarks": [
+    { "name": "Nassau Hall", "model": "princeton/nassau-hall", "lat": 40.348701, "lon": -74.659324, "heading": 340 },
+    { "name": "FitzRandolph Gate", "model": "princeton/fitzrandolph-gate", "lat": 40.34930, "lon": -74.65922, "heading": 340 },
+    { "name": "Princeton University Chapel", "model": "princeton/university-chapel", "lat": 40.348913, "lon": -74.656949, "heading": 250 },
+    { "name": "Palmer Square Christmas Tree", "model": "princeton/palmer-square", "lat": 40.350228, "lon": -74.661324 },
+    { "name": "Princeton Public Library", "model": "princeton/public-library", "lat": 40.351688, "lon": -74.660323, "heading": 70 }
+  ],
+  "shopChains": [
+    { "name": "HOAGIE HAVEN", "tagline": "NASSAU STREET LEGEND", "motif": "none", "placed": [{ "lat": 40.352175, "lon": -74.651908 }] }
+  ],
+  "neonSigns": {
+    "auto": { "text": "GO TIGERS", "count": 5 },
+    "placed": [
+      { "text": "HOAGIE HAVEN", "lat": 40.352175, "lon": -74.651908, "heading": 160 },
+      { "text": "PRINCETON", "lat": 40.35010, "lon": -74.6611, "heading": 160 },
+      { "text": "BOOKS & JOY", "lat": 40.351688, "lon": -74.660323, "heading": 70 }
+    ]
+  },
+  "setPieces": [
+    { "kind": "christmas-market", "lat": 40.35055, "lon": -74.66134, "heading": 160 },
+    { "kind": "rink", "lat": 40.35033, "lon": -74.66180, "heading": 160 }
+  ],
+  "props": [
+    { "model": "kit/snowman", "lat": 40.35223, "lon": -74.65199 },
+    { "model": "kit/nutcracker", "lat": 40.35215, "lon": -74.65185 },
+    { "model": "kit/xmas-tree", "lat": 40.34935, "lon": -74.65934 },
+    { "model": "kit/xmas-tree", "lat": 40.34925, "lon": -74.65908 },
+    { "model": "kit/north-pole-signpost", "lat": 40.35007, "lon": -74.66137 }
+  ]
+}
